@@ -4,6 +4,7 @@ import './index.css';
 import App from './App';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Home from './Pages/Home/Home';
+import Projects from './Pages/Projects/Projects';
 import { ThemeProvider } from '@mui/material/styles';
 import reportWebVitals from './reportWebVitals';
 import { createTheme } from '@mui/material';
@@ -35,6 +36,7 @@ root.render(
     <ThemeProvider theme={mytheme}>
     <Routes>
       <Route path="/" element={<Home />} />
+      <Route path="/projects" element={<Projects />} />
     </Routes>
     </ThemeProvider>
   </BrowserRouter>

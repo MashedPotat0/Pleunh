@@ -5,9 +5,11 @@ function Home() {
     return (
         <Container sx={{bgcolor: '#EEE', p:2, px:0, minHeight:'100vh'}}>
             <NavBar />
-            <Typography alignSelf="auto" variant="h1" sx={{my:4, color:'primary.main'}}>
-                Welcome to PleunHub!
-            </Typography>
+            <Paper elevation={3} sx={{p:2, m:2}}>
+                <Typography alignSelf="auto" variant="h1" sx={{my:4, color:'primary.main'}}>
+                    Welcome to PleunHub!
+                </Typography>
+            </Paper>
             <Box sx={{ display:'flex', flexDirection:{md:'row', xs:'column'}, alignItems:'top', justifyContent:'center', flexWrap:'wrap'}}>
             <Paper elevation={3} sx={{p:2, m:2, width:{md:'40%', xs:'90%'}}}>
             <Box>
